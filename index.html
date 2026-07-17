@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All About Smile — Modern Dental Clinic in Bidhannagar, Kolkata</title>
+<meta name="description" content="All About Smile is a modern dental clinic in Bidhannagar, Kolkata offering check-ups, root canal, implants, whitening, braces and emergency dental care. Book your appointment today.">
+<meta name="keywords" content="dentist, dental clinic, Kolkata, Bidhannagar, root canal, dental implants, teeth whitening, braces, pediatric dentistry, emergency dentist">
+<meta property="og:title" content="All About Smile — Modern Dental Clinic">
+<meta property="og:description" content="Healthy smiles start here. Book your appointment at All About Smile, Bidhannagar, Kolkata.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1668A8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "All About Smile",
+  "image": "",
+  "telephone": "+91-79085-85023",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "HA-245, HA Block, Sector 3, Bidhannagar",
+    "addressLocality": "Kolkata",
+    "addressRegion": "West Bengal",
+    "postalCode": "700097",
+    "addressCountry": "IN"
+  },
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:30","closes":"13:30"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"18:00","closes":"21:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday"],"opens":"10:30","closes":"13:30"}
+  ],
+  "priceRange": "$$"
+}
+</script>
+<style>
+  :root{
+    --white:#FFFFFF;
+    --bg:#F5FAFB;
+    --bg-alt:#EEF7F8;
+    --ink:#0C2434;
+    --ink-soft:#4C6478;
+    --blue:#1668A8;
+    --blue-deep:#0D4D7A;
+    --teal:#2FC6B8;
+    --teal-soft:#E3F7F5;
+    --line:rgba(12,36,52,0.09);
+    --danger:#E14848;
+    --shadow-sm:0 4px 16px rgba(12,36,52,0.06);
+    --shadow-md:0 14px 40px rgba(12,36,52,0.10);
+    --radius:20px;
+    --max:1180px;
+  }
+  [data-theme="dark"]{
+    --white:#0F2231;
+    --bg:#0B1B27;
+    --bg-alt:#122B3B;
+    --ink:#EAF3F7;
+    --ink-soft:#9FB6C6;
+    --line:rgba(234,243,247,0.10);
+    --teal-soft:#12363A;
+    --shadow-sm:0 4px 16px rgba(0,0,0,0.3);
+    --shadow-md:0 14px 40px rgba(0,0,0,0.4);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:'Inter', sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased;
+    transition:background .3s ease, color .3s ease;
+  }
+  h1,h2,h3,h4{font-family:'Plus Jakarta Sans', sans-serif; margin:0; color:var(--ink); letter-spacing:-0.01em;}
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 24px;}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:13px; font-weight:600; letter-spacing:.04em; text-transform:uppercase;
+    color:var(--blue); background:var(--teal-soft); padding:6px 16px; border-radius:100px;
+  }
+  section{padding:88px 0;}
+  .section-head{max-width:640px; margin:0 auto 52px; text-align:center;}
+  .section-head h2{font-size:clamp(28px,3.6vw,42px); margin-top:14px; font-weight:700;}
+  .section-head p{margin-top:14px; color:var(--ink-soft); font-size:16.5px;}
+  .skip-link{position:absolute; left:-999px; top:0; background:var(--blue); color:#fff; padding:12px 20px; border-radius:0 0 10px 0; z-index:200;}
+  .skip-link:focus{left:0;}
+  button, .btn{cursor:pointer; font-family:inherit;}
+  :focus-visible{outline:3px solid var(--teal); outline-offset:2px;}
+
+  /* ---- reveal animation ---- */
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1; transform:none; transition:none;}
+    *{scroll-behavior:auto !important;}
+  }
+
+  /* ---------- Header ---------- */
+  header{position:sticky; top:0; z-index:100; background:color-mix(in srgb, var(--white) 88%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);}
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 24px; max-width:var(--max); margin:0 auto;}
+  .brand{display:flex; align-items:center; gap:10px; font-family:'Plus Jakarta Sans'; font-weight:800; font-size:20px; color:var(--blue-deep);}
+  .brand svg{width:32px; height:32px;}
+  .nav-links{display:flex; gap:28px; font-size:14.5px; font-weight:600; list-style:none; margin:0; padding:0;}
+  .nav-links a{text-decoration:none; color:var(--ink); padding-bottom:4px; border-bottom:2px solid transparent; transition:border-color .2s ease, color .2s ease;}
+  .nav-links a:hover{color:var(--blue); border-color:var(--teal);}
+  .nav-actions{display:flex; align-items:center; gap:10px;}
+  .icon-btn{width:40px; height:40px; border-radius:50%; border:1px solid var(--line); background:var(--white); display:flex; align-items:center; justify-content:center; color:var(--blue-deep);}
+  .btn-primary{background:var(--blue); color:#fff; border:none; padding:12px 22px; border-radius:100px; font-size:14.5px; font-weight:600; text-decoration:none; display:inline-flex; align-items:center; gap:8px; transition:background .2s ease, transform .2s ease; box-shadow:var(--shadow-sm);}
+  .btn-primary:hover{background:var(--blue-deep); transform:translateY(-1px);}
+  .btn-ghost{border:1.5px solid var(--line); color:var(--blue-deep); padding:11px 22px; border-radius:100px; font-size:14.5px; font-weight:600; text-decoration:none; display:inline-flex; align-items:center; gap:8px; background:var(--white); transition:border-color .2s ease;}
+  .btn-ghost:hover{border-color:var(--blue);}
+  .btn-emergency{background:var(--danger); color:#fff; border:none; padding:10px 18px; border-radius:100px; font-size:13.5px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:6px;}
+  .menu-toggle{display:none; background:none; border:none; color:var(--blue-deep);}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:64px 0 40px; overflow:hidden; position:relative;}
+  .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:52px; align-items:center;}
+  .hero h1{font-size:clamp(36px,5.2vw,58px); line-height:1.06; font-weight:800;}
+  .hero h1 span{color:var(--teal);}
+  .hero p.lede{margin-top:20px; font-size:17.5px; color:var(--ink-soft); max-width:46ch;}
+  .hero-actions{display:flex; gap:14px; margin-top:32px; flex-wrap:wrap;}
+  .hero-trust{display:flex; gap:28px; margin-top:38px; flex-wrap:wrap;}
+  .trust-item{display:flex; align-items:center; gap:10px; font-size:14px; font-weight:600; color:var(--ink-soft);}
+  .trust-item svg{width:20px; height:20px; color:var(--teal);}
+  .hero-visual{position:relative;}
+  .hero-blob{position:absolute; inset:-10%; background:radial-gradient(circle at 30% 30%, var(--teal-soft), transparent 60%); z-index:0; border-radius:50%;}
+  .hero-card{position:relative; z-index:1; background:var(--white); border-radius:28px; box-shadow:var(--shadow-md); padding:14px; border:1px solid var(--line);}
+  .hero-card svg{border-radius:20px; width:100%; height:auto;}
+  .floating-stat{position:absolute; bottom:-22px; left:-22px; background:var(--white); border-radius:16px; box-shadow:var(--shadow-md); padding:16px 20px; z-index:2; display:flex; align-items:center; gap:12px;}
+  .floating-stat .num{font-family:'Plus Jakarta Sans'; font-weight:800; font-size:22px; color:var(--blue);}
+  .floating-stat .lbl{font-size:12px; color:var(--ink-soft); font-weight:600;}
+
+  /* ---------- Why choose us ---------- */
+  .why-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .why-card{background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:28px 24px; box-shadow:var(--shadow-sm); transition:transform .25s ease, box-shadow .25s ease;}
+  .why-card:hover{transform:translateY(-5px); box-shadow:var(--shadow-md);}
+  .why-icon{width:48px; height:48px; border-radius:14px; background:var(--teal-soft); color:var(--blue); display:flex; align-items:center; justify-content:center; margin-bottom:16px;}
+  .why-card h3{font-size:18px; margin-bottom:6px;}
+  .why-card p{font-size:14.5px; color:var(--ink-soft); margin:0;}
+
+  /* ---------- Services ---------- */
+  .services-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:18px;}
+  .service-card{background:var(--white); border:1px solid var(--line); border-radius:18px; padding:24px 20px; text-align:center; box-shadow:var(--shadow-sm); transition:transform .25s ease, box-shadow .25s ease;}
+  .service-card:hover{transform:translateY(-4px); box-shadow:var(--shadow-md); border-color:var(--teal);}
+  .service-icon{width:44px; height:44px; margin:0 auto 14px; color:var(--blue);}
+  .service-card h3{font-size:15.5px; margin-bottom:6px;}
+  .service-card p{font-size:13px; color:var(--ink-soft); margin:0;}
+
+  /* ---------- Dentists ---------- */
+  .dentist-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  .dentist-card{background:var(--white); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-sm); transition:box-shadow .25s ease, transform .25s ease;}
+  .dentist-card:hover{box-shadow:var(--shadow-md); transform:translateY(-4px);}
+  .dentist-photo{aspect-ratio:4/3; background:linear-gradient(135deg, var(--teal-soft), var(--bg-alt)); display:flex; align-items:center; justify-content:center;}
+  .dentist-avatar{width:84px; height:84px; border-radius:50%; background:var(--white); display:flex; align-items:center; justify-content:center; font-family:'Plus Jakarta Sans'; font-weight:800; font-size:28px; color:var(--blue); box-shadow:var(--shadow-sm);}
+  .dentist-body{padding:22px 22px 26px;}
+  .dentist-body h3{font-size:19px;}
+  .dentist-role{font-size:13px; color:var(--teal); font-weight:700; text-transform:uppercase; letter-spacing:.03em; margin-top:2px;}
+  .dentist-meta{display:flex; gap:16px; margin-top:14px; font-size:13px; color:var(--ink-soft); flex-wrap:wrap;}
+  .dentist-meta span{display:flex; align-items:center; gap:6px;}
+
+  /* ---------- Gallery ---------- */
+  .gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  .gallery-card{background:var(--white); border:1px solid var(--line); border-radius:18px; overflow:hidden; box-shadow:var(--shadow-sm);}
+  .compare{display:grid; grid-template-columns:1fr 1fr;}
+  .compare div{aspect-ratio:1/1; display:flex; align-items:center; justify-content:center; font-size:12.5px; font-weight:700; letter-spacing:.05em; text-transform:uppercase;}
+  .compare .before{background:var(--bg-alt); color:var(--ink-soft);}
+  .compare .after{background:var(--teal-soft); color:var(--blue-deep);}
+  .gallery-label{padding:14px 16px; font-size:14px; font-weight:600;}
+
+  /* ---------- Testimonials ---------- */
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .testi-card{background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:26px; box-shadow:var(--shadow-sm);}
+  .testi-stars{color:#F0A93E; font-size:14px; margin-bottom:12px; letter-spacing:2px;}
+  .testi-card p{font-size:14.5px; color:var(--ink-soft); margin:0 0 18px;}
+  .testi-person{display:flex; align-items:center; gap:12px;}
+  .testi-avatar{width:40px; height:40px; border-radius:50%; background:var(--teal-soft); color:var(--blue); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:14px;}
+  .testi-name{font-weight:700; font-size:14px;}
+  .testi-treat{font-size:12px; color:var(--ink-soft);}
+
+  /* ---------- Stats ---------- */
+  .stats-band{background:linear-gradient(135deg, var(--blue-deep), var(--blue)); border-radius:28px; padding:52px 40px; display:grid; grid-template-columns:repeat(4,1fr); gap:24px; color:#fff;}
+  .stat{text-align:center;}
+  .stat .num{font-family:'Plus Jakarta Sans'; font-size:38px; font-weight:800;}
+  .stat .lbl{font-size:13.5px; opacity:.85; margin-top:4px;}
+
+  /* ---------- Booking form ---------- */
+  .booking{display:grid; grid-template-columns:0.9fr 1.1fr; gap:44px; align-items:flex-start;}
+  .booking-info{background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:32px; box-shadow:var(--shadow-sm);}
+  .booking-info h3{font-size:20px; margin-bottom:14px;}
+  .booking-info ul{list-style:none; padding:0; margin:0; display:grid; gap:14px;}
+  .booking-info li{display:flex; gap:12px; font-size:14.5px; color:var(--ink-soft);}
+  .booking-info svg{width:20px; height:20px; color:var(--teal); flex:none;}
+  form.booking-form{background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:32px; box-shadow:var(--shadow-sm); display:grid; gap:16px;}
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  .field{display:flex; flex-direction:column; gap:6px;}
+  .field label{font-size:13px; font-weight:600; color:var(--ink);}
+  .field input, .field select, .field textarea{
+    border:1.5px solid var(--line); border-radius:12px; padding:12px 14px; font-size:14.5px;
+    font-family:inherit; background:var(--bg); color:var(--ink); transition:border-color .2s ease;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{border-color:var(--teal); outline:none;}
+  .field.error input, .field.error select, .field.error textarea{border-color:var(--danger);}
+  .error-msg{font-size:12px; color:var(--danger); min-height:14px;}
+  .form-success{display:none; background:var(--teal-soft); color:var(--blue-deep); padding:14px 18px; border-radius:12px; font-size:14px; font-weight:600;}
+  .form-success.show{display:block;}
+
+  /* ---------- Map + contact ---------- */
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:30px;}
+  .map-frame{width:100%; height:100%; min-height:320px; border:0; border-radius:var(--radius);}
+  .contact-card{background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:32px; box-shadow:var(--shadow-sm); display:grid; gap:18px;}
+  .contact-row{display:flex; gap:14px; align-items:flex-start;}
+  .contact-row svg{width:20px; height:20px; color:var(--blue); flex:none; margin-top:2px;}
+  .contact-row a{text-decoration:none; font-weight:600; color:var(--blue-deep);}
+  .hours-row{display:flex; justify-content:space-between; font-size:14px; padding:8px 0; border-bottom:1px dashed var(--line);}
+  .hours-row:last-child{border-bottom:none;}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{max-width:760px; margin:0 auto; display:grid; gap:14px;}
+  .faq-item{background:var(--white); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow-sm); overflow:hidden;}
+  .faq-q{width:100%; text-align:left; background:none; border:none; padding:20px 22px; font-size:15.5px; font-weight:600; display:flex; justify-content:space-between; align-items:center; color:var(--ink);}
+  .faq-q svg{width:18px; height:18px; color:var(--blue); transition:transform .25s ease; flex:none;}
+  .faq-item[open] .faq-q svg{transform:rotate(180deg);}
+  .faq-a{padding:0 22px 20px; font-size:14.5px; color:var(--ink-soft);}
+
+  /* ---------- Blog ---------- */
+  .blog-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:20px;}
+  .blog-card{background:var(--white); border:1px solid var(--line); border-radius:18px; overflow:hidden; box-shadow:var(--shadow-sm); transition:transform .25s ease, box-shadow .25s ease;}
+  .blog-card:hover{transform:translateY(-4px); box-shadow:var(--shadow-md);}
+  .blog-cover{aspect-ratio:16/10; background:linear-gradient(135deg, var(--teal-soft), var(--bg-alt)); display:flex; align-items:center; justify-content:center; color:var(--blue);}
+  .blog-body{padding:18px 18px 22px;}
+  .blog-tag{font-size:11.5px; font-weight:700; color:var(--teal); text-transform:uppercase; letter-spacing:.04em;}
+  .blog-body h3{font-size:16px; margin-top:8px;}
+  .blog-body p{font-size:13.5px; color:var(--ink-soft); margin-top:8px;}
+  .blog-link{display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:700; color:var(--blue); margin-top:12px; text-decoration:none;}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{background:var(--teal-soft); border-radius:28px; padding:56px 50px; display:flex; align-items:center; justify-content:space-between; gap:26px; flex-wrap:wrap;}
+  .cta-band h2{font-size:clamp(24px,3vw,32px);}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--blue-deep); color:#DCEBF4; padding:64px 0 30px;}
+  .footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:40px;}
+  .footer-brand{display:flex; align-items:center; gap:10px; font-family:'Plus Jakarta Sans'; font-weight:800; font-size:20px; color:#fff;}
+  footer h4{color:#fff; font-size:14.5px; margin-bottom:16px;}
+  footer ul{list-style:none; padding:0; margin:0; display:grid; gap:10px; font-size:14px;}
+  footer a{text-decoration:none; color:#BCD5E5; transition:color .2s ease;}
+  footer a:hover{color:#fff;}
+  .footer-social{display:flex; gap:10px; margin-top:16px;}
+  .footer-social a{width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center;}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,0.12); margin-top:44px; padding-top:22px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:13px; color:#9FC0D6;}
+
+  /* ---------- Floating buttons ---------- */
+  .floating-stack{position:fixed; right:22px; bottom:22px; z-index:150; display:flex; flex-direction:column; gap:12px; align-items:flex-end;}
+  .fab{width:56px; height:56px; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:var(--shadow-md); text-decoration:none; color:#fff;}
+  .fab-whatsapp{background:#25D366;}
+  .fab-call{background:var(--danger);}
+  .fab svg{width:26px; height:26px;}
+
+  @media (max-width: 980px){
+    .why-grid, .services-grid, .dentist-grid, .gallery-grid, .testi-grid, .blog-grid{grid-template-columns:repeat(2,1fr);}
+    .stats-band{grid-template-columns:repeat(2,1fr);}
+    .booking, .contact-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width: 860px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-visual{order:-1; max-width:420px; margin:0 auto;}
+    .nav-links, .nav-actions .btn-ghost{display:none;}
+    .menu-toggle{display:block;}
+  }
+  @media (max-width: 620px){
+    .why-grid, .services-grid, .dentist-grid, .gallery-grid, .testi-grid, .blog-grid, .form-row{grid-template-columns:1fr;}
+    .stats-band{grid-template-columns:1fr 1fr; padding:36px 22px;}
+    section{padding:60px 0;}
+    .footer-grid{grid-template-columns:1fr;}
+    .cta-band{padding:36px 24px; text-align:center; justify-content:center;}
+  }
+
+  /* Mobile nav drawer */
+  .mobile-drawer{position:fixed; inset:0; background:rgba(12,36,52,0.5); z-index:120; display:none;}
+  .mobile-drawer.open{display:block;}
+  .drawer-panel{position:absolute; top:0; right:0; height:100%; width:78%; max-width:320px; background:var(--white); padding:24px; box-shadow:var(--shadow-md);}
+  .drawer-panel ul{list-style:none; padding:0; display:grid; gap:18px; margin-top:36px; font-size:16px; font-weight:600;}
+  .drawer-panel a{text-decoration:none; color:var(--ink);}
+  .drawer-close{background:none; border:none; color:var(--ink); float:right;}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header>
+  <div class="nav">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" fill="none"><path d="M16 4C10 4 6 8 6 14c0 5 2 7 2.5 10.5.3 2 1.5 3 3 3s2.3-1.2 2.6-3.1c.3-2 .9-3.4 1.9-3.4s1.6 1.4 1.9 3.4c.3 1.9 1.1 3.1 2.6 3.1s2.7-1 3-3C24.5 21 26 19 26 14c0-6-4-10-10-10Z" stroke="#1668A8" stroke-width="1.6"/></svg>
+      All About Smile
+    </div>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#dentists">Dentists</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#booking">Book Now</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#blog">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2 12h2M20 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+      </button>
+      <a class="btn-ghost" href="tel:+917908585023" aria-label="Call the clinic">Call Now</a>
+      <a class="btn-primary" href="#booking">Book Appointment</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-drawer" id="mobileDrawer">
+  <div class="drawer-panel">
+    <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#dentists">Dentists</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#booking">Book Now</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="tel:+917908585023" class="btn-primary">Call Now</a></li>
+    </ul>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Trusted dental care in Bidhannagar</span>
+        <h1 style="margin-top:18px;">Healthy Smiles <span>Start Here</span></h1>
+        <p class="lede">Gentle, modern dentistry for the whole family — from routine check-ups to root canals, implants and full smile makeovers, delivered with clear communication and pain-managed care.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#booking">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+            Book Appointment
+          </a>
+          <a class="btn-ghost" href="tel:+917908585023">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+            Call Now
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 4v5c0 5-3.4 7.7-7 9-3.6-1.3-7-4-7-9V7z"/></svg> Sterilized equipment</div>
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-9.5-9C.5 8 2 4 6 4c2.5 0 4 1.5 6 4 2-2.5 3.5-4 6-4 4 0 5.5 4 3.5 8-2.5 4.5-9.5 9-9.5 9Z"/></svg> Painless treatment</div>
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> Open 7 days</div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-blob" aria-hidden="true"></div>
+        <div class="hero-card">
+          <svg viewBox="0 0 480 380" role="img" aria-label="Illustration of a dentist consulting with a patient">
+            <rect width="480" height="380" rx="16" fill="#EEF7F8"/>
+            <circle cx="150" cy="150" r="70" fill="#DFF3F1"/>
+            <circle cx="330" cy="230" r="90" fill="#E3F7F5"/>
+            <rect x="90" y="180" width="140" height="160" rx="18" fill="#FFFFFF"/>
+            <circle cx="160" cy="235" r="34" fill="#1668A8"/>
+            <rect x="130" y="278" width="60" height="50" rx="14" fill="#1668A8" opacity="0.85"/>
+            <rect x="260" y="150" width="150" height="180" rx="18" fill="#FFFFFF"/>
+            <circle cx="335" cy="205" r="30" fill="#2FC6B8"/>
+            <rect x="300" y="242" width="70" height="60" rx="14" fill="#2FC6B8" opacity="0.85"/>
+            <path d="M150 250c8 16 44 16 52 0" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+        <div class="floating-stat">
+          <div class="num">4.9★</div>
+          <div class="lbl">Patient rating<br>350+ reviews</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why choose us</span>
+        <h2>Dentistry built on trust, not just tools.</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a4 4 0 0 1 4 4c0 2-1 3-1 5s1 2 1 4a4 4 0 0 1-8 0c0-2 1-2 1-4s-1-3-1-5a4 4 0 0 1 4-4Z"/></svg></div>
+          <h3>Experienced Dentists</h3>
+          <p>Clinical experience across routine care, surgery and cosmetic dentistry, treating cases other clinics refer out.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg></div>
+          <h3>Latest Technology</h3>
+          <p>Digital diagnostics and modern equipment used to plan treatment precisely before any procedure begins.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-9.5-9C.5 8 2 4 6 4c2.5 0 4 1.5 6 4 2-2.5 3.5-4 6-4 4 0 5.5 4 3.5 8-2.5 4.5-9.5 9-9.5 9Z"/></svg></div>
+          <h3>Painless Treatment</h3>
+          <p>Comfort-first techniques and clear step-by-step communication, especially for anxious and first-time patients.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17V7a2 2 0 0 1 2-2h6l8 8v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M9 12h6"/></svg></div>
+          <h3>Affordable Pricing</h3>
+          <p>Transparent, upfront costs discussed before treatment starts — no surprises on your final bill.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <h3>Emergency Dental Care</h3>
+          <p>Same-day appointments for sudden pain, breakages and dental trauma, with 24/7 phone support.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 4v5c0 5-3.4 7.7-7 9-3.6-1.3-7-4-7-9V7z"/></svg></div>
+          <h3>Sterilized Equipment</h3>
+          <p>Hospital-grade sterilization protocols followed for every instrument, every patient, every time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="background:var(--bg-alt);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our services</span>
+        <h2>Complete dental care under one roof.</h2>
+        <p>From a routine clean to a full smile makeover — every treatment plan starts with an honest diagnosis.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c-4 0-7 3-7 7 0 3 1 4.5 1.4 6.8.2 1.2 1 1.9 1.9 1.9s1.4-.8 1.6-1.9c.2-1.2.6-2 2.1-2s1.9.8 2.1 2c.2 1.1.7 1.9 1.6 1.9s1.7-.7 1.9-1.9C17.9 14.5 19 13 19 10c0-4-3-7-7-7Z"/></svg><h3>Dental Check-up</h3><p>Routine exams to catch issues early.</p></div>
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M12 4v16"/></svg><h3>Teeth Cleaning</h3><p>Professional scaling and polishing.</p></div>
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v6M9 5h6M6 14c0 5 2.5 8 6 8s6-3 6-8a6 6 0 0 0-12 0Z"/></svg><h3>Root Canal Treatment</h3><p>Pain-managed RCT in a few visits.</p></div>
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v20M6 8l6-6 6 6"/></svg><h3>Dental Implants</h3><p>Permanent, natural-feeling replacements.</p></div>
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M4 12a8 8 0 0 1 16 0M4 12a8 8 0 0 0 16 0"/></svg><h3>Teeth Whitening</h3><p>Brighter shade in a single session.</p></div>
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="10" width="16" height="6" rx="3"/></svg><h3>Braces & Aligners</h3><p>Straightening for teens and adults.</p></div>
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.5-9.5-9C.5 8 2 4 6 4c2.5 0 4 1.5 6 4 2-2.5 3.5-4 6-4 4 0 5.5 4 3.5 8-2.5 4.5-9.5 9-9.5 9Z"/></svg><h3>Smile Makeover</h3><p>Combined cosmetic treatment plans.</p></div>
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1 3-6Z"/></svg><h3>Tooth Extraction</h3><p>Including wisdom tooth removal.</p></div>
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><h3>Pediatric Dentistry</h3><p>Gentle, friendly care for children.</p></div>
+        <div class="service-card reveal"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="4" width="14" height="16" rx="3"/><path d="M9 9h6M9 13h6"/></svg><h3>Dentures</h3><p>Custom full and partial dentures.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DENTISTS -->
+  <section id="dentists">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Meet our dentists</span>
+        <h2>The team behind every treatment plan.</h2>
+      </div>
+      <div class="dentist-grid">
+        <div class="dentist-card reveal">
+          <div class="dentist-photo"><div class="dentist-avatar">BD</div></div>
+          <div class="dentist-body">
+            <h3>Dr. Budhaditya De</h3>
+            <div class="dentist-role">Lead Dentist &amp; Clinic Director</div>
+            <div class="dentist-meta">
+              <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10L12 4 2 10l10 6 10-6Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>BDS, MDS</span>
+              <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>10+ yrs</span>
+            </div>
+            <p style="font-size:13.5px; color:var(--ink-soft); margin-top:12px;">Specializes in root canal treatment, crowns, cosmetic and restorative dentistry.</p>
+          </div>
+        </div>
+        <div class="dentist-card reveal">
+          <div class="dentist-photo"><div class="dentist-avatar">AS</div></div>
+          <div class="dentist-body">
+            <h3>Dr. Ananya Sen</h3>
+            <div class="dentist-role">Orthodontist</div>
+            <div class="dentist-meta">
+              <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10L12 4 2 10l10 6 10-6Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>BDS, MDS</span>
+              <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>8+ yrs</span>
+            </div>
+            <p style="font-size:13.5px; color:var(--ink-soft); margin-top:12px;">Specializes in braces, clear aligners and bite correction for teens and adults.</p>
+          </div>
+        </div>
+        <div class="dentist-card reveal">
+          <div class="dentist-photo"><div class="dentist-avatar">RK</div></div>
+          <div class="dentist-body">
+            <h3>Dr. Rohan Kapoor</h3>
+            <div class="dentist-role">Pediatric &amp; Oral Surgeon</div>
+            <div class="dentist-meta">
+              <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10L12 4 2 10l10 6 10-6Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>BDS</span>
+              <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>6+ yrs</span>
+            </div>
+            <p style="font-size:13.5px; color:var(--ink-soft); margin-top:12px;">Specializes in children's dentistry, extractions and minor oral surgery.</p>
+          </div>
+        </div>
+      </div>
+      <p style="text-align:center; font-size:12.5px; color:var(--ink-soft); margin-top:24px;">Sample team profiles — replace with your clinic's real dentists, photos and qualifications.</p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" style="background:var(--bg-alt);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Smile gallery</span>
+        <h2>Real results, before and after.</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-card reveal">
+          <div class="compare"><div class="before">Before</div><div class="after">After</div></div>
+          <div class="gallery-label">Teeth whitening — 1 session</div>
+        </div>
+        <div class="gallery-card reveal">
+          <div class="compare"><div class="before">Before</div><div class="after">After</div></div>
+          <div class="gallery-label">Smile makeover — full arch</div>
+        </div>
+        <div class="gallery-card reveal">
+          <div class="compare"><div class="before">Before</div><div class="after">After</div></div>
+          <div class="gallery-label">Braces — 14 month course</div>
+        </div>
+      </div>
+      <p style="text-align:center; font-size:12.5px; color:var(--ink-soft); margin-top:20px;">Placeholder gallery — swap in real patient photos (with consent) for the live site.</p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Patient testimonials</span>
+        <h2>350+ reviews, a 4.9 average.</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>Went in nervous about a wisdom tooth extraction. It was handled with real care and recovery was smooth from day one.</p>
+          <div class="testi-person"><div class="testi-avatar">P</div><div><div class="testi-name">Priya M.</div><div class="testi-treat">Tooth extraction</div></div></div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>First clinic that felt transparent about cost and treatment from the very first visit. Genuinely reassuring experience.</p>
+          <div class="testi-person"><div class="testi-avatar">A</div><div><div class="testi-name">Arjun T.</div><div class="testi-treat">General check-up</div></div></div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>Crowning and root canal on three teeth, completed in just three visits — noticeably more comfortable afterward.</p>
+          <div class="testi-person"><div class="testi-avatar">S</div><div><div class="testi-name">Sneha R.</div><div class="testi-treat">Root canal & crowns</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section>
+    <div class="wrap">
+      <div class="stats-band reveal">
+        <div class="stat"><div class="num" data-count="10000">0</div><div class="lbl">Happy Patients</div></div>
+        <div class="stat"><div class="num" data-count="15">0</div><div class="lbl">Years Experience</div></div>
+        <div class="stat"><div class="num" data-count="99">0</div><div class="lbl">Success Rate %</div></div>
+        <div class="stat"><div class="num" data-suffix-text="24/7">0</div><div class="lbl">Emergency Support</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking" style="background:var(--bg-alt);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Book an appointment</span>
+        <h2>Reserve your visit in under a minute.</h2>
+      </div>
+      <div class="booking">
+        <div class="booking-info reveal">
+          <h3>What to expect</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg> We'll call to confirm your slot within a few hours.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> Same-day slots available for emergencies.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg> No payment required to book — pay at the clinic.</li>
+          </ul>
+        </div>
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+          <div class="form-success" id="formSuccess">Thanks — your request has been received. We'll call you shortly to confirm.</div>
+          <div class="form-row">
+            <div class="field">
+              <label for="fname">Full name</label>
+              <input type="text" id="fname" name="name" required autocomplete="name">
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="fphone">Phone number</label>
+              <input type="tel" id="fphone" name="phone" required autocomplete="tel" placeholder="+91">
+              <span class="error-msg"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="femail">Email address</label>
+            <input type="email" id="femail" name="email" required autocomplete="email">
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="ftreatment">Treatment</label>
+              <select id="ftreatment" name="treatment" required>
+                <option value="">Select a treatment</option>
+                <option>Dental Check-up</option>
+                <option>Teeth Cleaning</option>
+                <option>Root Canal Treatment</option>
+                <option>Dental Implants</option>
+                <option>Teeth Whitening</option>
+                <option>Braces & Aligners</option>
+                <option>Smile Makeover</option>
+                <option>Tooth Extraction</option>
+                <option>Pediatric Dentistry</option>
+                <option>Dentures</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="fdate">Preferred date</label>
+              <input type="date" id="fdate" name="date" required>
+              <span class="error-msg"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="ftime">Preferred time</label>
+            <input type="time" id="ftime" name="time" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="field">
+            <label for="fmessage">Message (optional)</label>
+            <textarea id="fmessage" name="message" rows="3" placeholder="Tell us about your concern"></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="justify-content:center;">Request Appointment</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP + CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Visit or contact us</span>
+        <h2>Sector 3, Bidhannagar — open every day.</h2>
+      </div>
+      <div class="contact-grid">
+        <iframe class="map-frame reveal" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Clinic location map"
+          src="https://www.google.com/maps?q=All+About+Smiles+HA-245+HA+Block+Sector+3+Bidhannagar+Kolkata&output=embed"></iframe>
+        <div class="contact-card reveal">
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg><a href="tel:+917908585023">+91 79085 85023</a></div>
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5Z"/><path d="M4 7l8 6 8-6"/></svg><a href="mailto:hello@allaboutsmile.example">hello@allaboutsmile.example</a></div>
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20l1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg><a href="https://wa.me/917908585023" target="_blank" rel="noopener">Message us on WhatsApp</a></div>
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>HA-245, HA Block, Sector 3, Bidhannagar, Kolkata, West Bengal 700097</span></div>
+          <div>
+            <div class="hours-row"><span>Mon – Sat</span><span>10:30 AM–1:30 PM, 6–9 PM</span></div>
+            <div class="hours-row"><span>Sunday</span><span>10:30 AM–1:30 PM</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--bg-alt);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Frequently asked</span>
+        <h2>Answers before you ask.</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary class="faq-q">Do you take walk-in emergency patients? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <p class="faq-a">Yes — call ahead if possible, but we hold same-day slots for dental emergencies including broken teeth and sudden pain.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary class="faq-q">Is the root canal treatment painful? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <p class="faq-a">Modern RCT is performed under local anesthesia and is generally no more uncomfortable than a filling. Most patients describe it as painless.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary class="faq-q">Do you treat children? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <p class="faq-a">Yes, our pediatric dentist handles check-ups, fillings and extractions for children in a calm, friendly setting.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary class="faq-q">What payment options are available? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <p class="faq-a">We accept cash, cards and UPI payments, with costs discussed and agreed before treatment begins.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">From the blog</span>
+        <h2>Dental care tips worth reading.</h2>
+      </div>
+      <div class="blog-grid">
+        <a class="blog-card reveal" href="#">
+          <div class="blog-cover"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14l-4-2-4 2-4-2Z"/></svg></div>
+          <div class="blog-body">
+            <div class="blog-tag">Dental Care Tips</div>
+            <h3>5 habits that protect your enamel for life</h3>
+            <p>Small daily changes that make the biggest difference to long-term tooth health.</p>
+            <span class="blog-link">Read more →</span>
+          </div>
+        </a>
+        <a class="blog-card reveal" href="#">
+          <div class="blog-cover"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M4 12a8 8 0 0 1 16 0M4 12a8 8 0 0 0 16 0"/></svg></div>
+          <div class="blog-body">
+            <div class="blog-tag">Oral Hygiene</div>
+            <h3>Brushing vs. flossing: what actually matters more</h3>
+            <p>A closer look at where most people's routines fall short.</p>
+            <span class="blog-link">Read more →</span>
+          </div>
+        </a>
+        <a class="blog-card reveal" href="#">
+          <div class="blog-cover"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <div class="blog-body">
+            <div class="blog-tag">Teeth Whitening</div>
+            <h3>What to expect from a professional whitening session</h3>
+            <p>How it compares to home kits, and how long results really last.</p>
+            <span class="blog-link">Read more →</span>
+          </div>
+        </a>
+        <a class="blog-card reveal" href="#">
+          <div class="blog-cover"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+          <div class="blog-body">
+            <div class="blog-tag">Children's Dental Health</div>
+            <h3>Getting your child comfortable with the dentist</h3>
+            <p>Practical tips for a calmer first visit and every one after.</p>
+            <span class="blog-link">Read more →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>Ready when your smile is.</h2>
+        <div class="hero-actions" style="margin-top:0;">
+          <a class="btn-primary" href="#booking">Book Appointment</a>
+          <a class="btn-ghost" href="tel:+917908585023">Call +91 79085 85023</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 32 32" fill="none" width="26" height="26"><path d="M16 4C10 4 6 8 6 14c0 5 2 7 2.5 10.5.3 2 1.5 3 3 3s2.3-1.2 2.6-3.1c.3-2 .9-3.4 1.9-3.4s1.6 1.4 1.9 3.4c.3 1.9 1.1 3.1 2.6 3.1s2.7-1 3-3C24.5 21 26 19 26 14c0-6-4-10-10-10Z" stroke="#DCEBF4" stroke-width="1.6"/></svg>
+          All About Smile
+        </div>
+        <p style="font-size:14px; margin-top:14px; max-width:32ch; color:#AFCBDF;">Modern, comfort-first dental care in Bidhannagar, Kolkata — open seven days a week.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2a1 1 0 0 1 1-1Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r="1"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20l1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#dentists">Dentists</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#booking">Book Appointment</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Root Canal Treatment</a></li>
+          <li><a href="#services">Dental Implants</a></li>
+          <li><a href="#services">Teeth Whitening</a></li>
+          <li><a href="#services">Braces &amp; Aligners</a></li>
+          <li><a href="#services">Pediatric Dentistry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 All About Smile Dental Clinic. All rights reserved.</span>
+      <span>HA-245, HA Block, Sector 3, Bidhannagar, Kolkata 700097</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating-stack">
+  <a class="fab fab-whatsapp" href="https://wa.me/917908585023" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20l1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+  </a>
+  <a class="fab fab-call" href="tel:+917908585023" aria-label="Emergency call">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+  </a>
+</div>
+
+<script>
+  // Mobile drawer
+  const menuToggle = document.getElementById('menuToggle');
+  const drawer = document.getElementById('mobileDrawer');
+  const drawerClose = document.getElementById('drawerClose');
+  menuToggle.addEventListener('click', () => drawer.classList.add('open'));
+  drawerClose.addEventListener('click', () => drawer.classList.remove('open'));
+  drawer.addEventListener('click', (e) => { if (e.target === drawer) drawer.classList.remove('open'); });
+  drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
+
+  // Dark mode toggle
+  const themeToggle = document.getElementById('themeToggle');
+  const root = document.documentElement;
+  const stored = null; // no localStorage per artifact sandbox rules; session-only toggle
+  let dark = false;
+  themeToggle.addEventListener('click', () => {
+    dark = !dark;
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Animated stat counters
+  const counters = document.querySelectorAll('.stat .num[data-count]');
+  const counterIO = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const target = parseInt(el.getAttribute('data-count'), 10);
+      let current = 0;
+      const step = Math.max(1, Math.round(target / 60));
+      const tick = () => {
+        current += step;
+        if (current >= target){ el.textContent = target.toLocaleString() + (target===99?'%':'+'); return; }
+        el.textContent = current.toLocaleString();
+        requestAnimationFrame(tick);
+      };
+      tick();
+      counterIO.unobserve(el);
+    });
+  }, { threshold: 0.4 });
+  counters.forEach(el => counterIO.observe(el));
+  document.querySelectorAll('.stat .num[data-suffix-text]').forEach(el => {
+    el.textContent = el.getAttribute('data-suffix-text');
+  });
+
+  // Booking form validation
+  const form = document.getElementById('bookingForm');
+  const success = document.getElementById('formSuccess');
+  const validators = {
+    name: v => v.trim().length > 1 || 'Please enter your full name.',
+    phone: v => /^[+\d][\d\s-]{7,}$/.test(v.trim()) || 'Enter a valid phone number.',
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) || 'Enter a valid email address.',
+    treatment: v => v !== '' || 'Please select a treatment.',
+    date: v => v !== '' || 'Please choose a preferred date.',
+    time: v => v !== '' || 'Please choose a preferred time.'
+  };
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let valid = true;
+    Object.keys(validators).forEach(name => {
+      const input = form.elements[name];
+      const field = input.closest('.field');
+      const msgEl = field.querySelector('.error-msg');
+      const result = validators[name](input.value);
+      if (result !== true){
+        field.classList.add('error');
+        msgEl.textContent = result;
+        valid = false;
+      } else {
+        field.classList.remove('error');
+        msgEl.textContent = '';
+      }
+    });
+    if (valid){
+      success.classList.add('show');
+      form.reset();
+      success.scrollIntoView({behavior:'smooth', block:'center'});
+    }
+  });
+</script>
+</body>
+</html>
